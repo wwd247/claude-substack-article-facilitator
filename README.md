@@ -1,4 +1,4 @@
-# Substack Article Facilitator
+# Claude Substack Article Facilitator Version 2.0
 
 Takes you from an idea, or no idea at all, to a finished, graded long-form article that's ready to paste into Substack, LinkedIn or your blog.
 
