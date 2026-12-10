@@ -25,7 +25,12 @@ Each article gets its own Claude Doc named "[SAF] " followed by the headline, wi
 /plugin install substack-article-facilitator --marketplace wwd247/claude-substack-article-facilitator
 ```
 
-**claude.ai (web, desktop or phone):** download `claude-substack-article-facilitator.zip` from the [latest release](https://github.com/wwd247/claude-substack-article-facilitator/releases/latest), then upload it in claude.ai under Settings, Plugins. Don't unzip it first.
+**claude.ai (web, desktop or phone):** download `claude-substack-article-facilitator.zip` from the [latest release](https://github.com/wwd247/claude-substack-article-facilitator/releases/latest), then in claude.ai:
+
+1. Click your profile in the bottom left corner, then **Settings**.
+2. Click **Plugins**.
+3. At the very bottom of the page, click **Browse plugins**.
+4. Click **Add** in the top right corner and upload the zip. Don't unzip it first.
 
 ## Setup
 
