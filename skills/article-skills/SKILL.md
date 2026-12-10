@@ -115,7 +115,7 @@ Also offer a template option: if the user shares a link to an article they like,
 
 Before writing, ask for the real material, one question at a time, up to about 5 questions: the story behind the idea, specific moments, numbers, tools, what went wrong and what they learned. Save each answer to the Notes tab as soon as it's given, close to word for word. Listen to the whole story before shaping it.
 
-**Check statistics.** If the user quotes a figure or fact from someone else (for example "ChatGPT has 900 million weekly users"), check it with a web search if you can. Log the figure, the source's name, its date and link in a "Sources" list in the Publishing Notes tab, and link the source in the article. If the figure has changed, tell the user and agree the wording. If you can't check it, mark it [TO CONFIRM: source]. Real stories lift the grade more than anything else. Never invent a story, number or result; mark anything missing as [TO CONFIRM].
+**Check statistics.** If the user quotes a figure or fact from someone else (for example "80% of small businesses now use AI"), check it with a web search if you can. Log the figure, the source's name, its date and link in a "Sources" list in the Publishing Notes tab, and link the source in the article. If the figure has changed, tell the user and agree the wording. If you can't check it, mark it [TO CONFIRM: source]. Real stories lift the grade more than anything else. Never invent a story, number or result; mark anything missing as [TO CONFIRM].
 
 ## Step 4: Draft double, keep the best (list-type articles only)
 
