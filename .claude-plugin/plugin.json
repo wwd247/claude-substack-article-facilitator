@@ -1,0 +1,22 @@
+{
+  "name": "substack-article-facilitator",
+  "displayName": "Substack Article Facilitator",
+  "version": "2.0.0",
+  "description": "Takes you from an idea to a finished, graded long-form article for Substack, LinkedIn or a blog: author profile and brand briefs, ideas, interview, headline chosen from a 50-hook library, drafting in a Claude Doc, ready-to-paste Nano Banana image prompts, and grading out of 10 with and without images. Saves progress so you can carry on in a new chat.",
+  "author": {
+    "name": "Darren Thompson",
+    "email": "darrenthompson_1975@hotmail.com",
+    "url": "https://www.linkedin.com/in/dlt8910/"
+  },
+  "keywords": [
+    "substack",
+    "linkedin",
+    "articles",
+    "newsletter",
+    "writing",
+    "content",
+    "headlines",
+    "grading"
+  ],
+  "license": "MIT"
+}

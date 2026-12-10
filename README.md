@@ -1,41 +1,45 @@
 # Substack Article Facilitator
 
-Write better Substack articles, faster, without handing your voice to AI. The Substack Article Facilitator guides you from first idea to finished piece, grades it until it's ready to publish, and repurposes it for LinkedIn, so one article works on two platforms.
+Takes you from an idea, or no idea at all, to a finished, graded long-form article that's ready to paste into Substack, LinkedIn or your blog.
 
-## Our approach
+## What it does
 
-This isn't a tool for churning out AI slop. Your ideas, experience and stories stay at the centre of every piece. The AI is your editor and coach, not your ghostwriter.
+1. **Sets you up once.** It asks a few questions to build your author profile (your background, experience, where you publish, UK or US spelling) and a brand brief for each brand you write for. Both are saved in tabs of your article doc and reused automatically for your next article, so you're only asked once.
+2. **Finds the article.** It asks what kind of article you want, then suggests 5 ideas or works with your own.
+3. **Interviews you,** one question at a time, for the real story, numbers and lessons. Nothing is invented; gaps are marked [TO CONFIRM], and any statistics you quote are checked and their sources listed.
+4. **Lets you choose the headline.** It picks the 5 best-fitting hooks from a library of 50, scores each one, and you choose.
+5. **Writes the article in a Claude Doc**, one section at a time, so you can watch.
+6. **Writes image prompts** for Nano Banana in Gemini (1920 x 1080, landscape), ready to copy and paste.
+7. **Grades the article out of 10**, with and without the images, and only changes your own words with your agreement.
+8. **Ends with a ready-to-paste checklist,** after checking nothing is left marked [TO CONFIRM]. It never publishes anything for you.
 
-## What's inside
+## Carrying on later
 
-One skill bundle with three skills that work together, plus a hook library.
+Each article gets its own Claude Doc named "[SAF] " followed by the headline, with a Notes tab that saves your answers as you go. If you're interrupted, start a new chat and say "carry on with my article". It finds the doc and picks up where you left off.
 
-| Skill | What it does | Use it when you say |
-| --- | --- | --- |
-| **Article Coach** | Runs the whole process: your author profile, article ideas, an interview to draw out your real stories, drafting, grading, image prompts and a ready-to-paste checklist | "Help me write an article", "I have an article idea", "What should I write about next?" |
-| **Article Writer** | Drafts the article from your material: headline and opening first, then the body, a Substack version and a LinkedIn newsletter version | "Write an article about...", "Draft my LinkedIn newsletter on..." |
-| **Article Grader** | Scores a draft out of 10 on headline, opening, structure, substance, momentum, voice, value and ending, runs a voice and format check, and gives the top 3 fixes | "Grade this article", "Is this ready to publish?" |
+## Install
 
-**Hook Library:** 50 proven headline and opening patterns in 12 categories, such as receipts, contrarian, confession and before and after. The writer uses them for its headline options, filled only with your real details.
+**Claude Code:**
 
-**Author profile:** the first time you use the coach, it asks about your background, readers, call to action, UK or US spelling and writing rules. With your approval, it saves your answers as your own private profile: in your installed copy of the skill in the Claude app, as `author-profile.md` in your folder in Claude Code, or as a file you can add to a Claude Project. All three skills use it, so every article sounds like you. Your profile never goes back into the shared template.
+```
+/plugin install substack-article-facilitator --marketplace wwd247/claude-substack-article-facilitator
+```
 
-**Profile updates:** at the end of each session, the coach asks: "Would you like me to summarise and update your profile to include things I've learned about you today?" It shows you the changes first and only saves them if you say yes.
+**claude.ai (web, desktop or phone):** download `claude-substack-article-facilitator.zip` from the [latest release](https://github.com/wwd247/claude-substack-article-facilitator/releases/latest), then upload it in claude.ai under Settings, Plugins. Don't unzip it first.
 
-## How to install
+## Setup
 
-1. Download `substack-article-facilitator.zip` from this repository.
-2. In Claude, open **Customize > Skills** and upload the zip.
-3. Start a new chat and say "Help me write an article".
+- Use it in claude.ai (web or desktop) or Claude Code. Claude Docs is built into claude.ai.
+- For images, you'll need a Google account to use Nano Banana in Gemini: https://gemini.google.com/app
 
-The Substack Article Facilitator works on its own. You don't need any other plugin.
+## How to start
+
+Say "help me write an article", "I have an article idea" or "carry on with my article".
 
 ## Credits
 
-This skill set was heavily inspired by Sabrina Ramonov's Blotato skill set.
+Inspired by Sabrina Ramonov's Blotato content skills (https://blotato.com), in particular the content coach, post writer, post grader and viral hooks library, adapted here for long-form articles.
 
-## Version
+## Contact
 
-**v1 (November 2026):** Article Coach, Article Writer, Article Grader and a Hook Library of 50 hooks.
-
-**Coming in v2:** 50 more hooks for the Hook Library.
+Darren Thompson: https://www.linkedin.com/in/dlt8910/ · darrenthompson_1975@hotmail.com

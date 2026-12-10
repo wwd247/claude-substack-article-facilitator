@@ -1,0 +1,16 @@
+{
+  "name": "darren-thompson-plugins",
+  "description": "Claude plugins by Darren Thompson | AI Guru.",
+  "owner": {
+    "name": "Darren Thompson",
+    "url": "https://www.linkedin.com/in/dlt8910/"
+  },
+  "plugins": [
+    {
+      "name": "substack-article-facilitator",
+      "source": "./",
+      "description": "From an idea to a finished, graded long-form article for Substack, LinkedIn or a blog, written in a Claude Doc in your own voice.",
+      "version": "2.0.0"
+    }
+  ]
+}
